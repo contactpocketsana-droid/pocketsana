@@ -13,8 +13,8 @@ ohne Server.</p>
 
 <ul class="facts">
   <li><strong>Lokal und verschlüsselt</strong><span>Alle Einträge liegen in einer verschlüsselten Datenbank auf deinem Gerät, geschützt durch deine PIN. Wir erhalten sie zu keinem Zeitpunkt.</span></li>
-  <li><strong>Kein Konto bei uns, keine Werbung, kein Tracking</strong><span>Die einzige Internetverbindung, die die App selbst auslöst, ist die Abo-Prüfung über Google Play bzw. den App Store.</span></li>
-  <li><strong>14 Tage kostenlos</strong><span>Danach brauchst du für neue Einträge ein Abo über Google Play oder den App Store – monatlich oder, in ausgewählten Ländern, jährlich. Deine bestehenden Einträge bleiben immer les- und exportierbar.</span></li>
+  <li><strong>Kein Konto bei uns, keine Werbung, kein Tracking</strong><span>Gesundheitsdaten verlassen dein Gerät nur, wenn du sie selbst exportierst oder teilst; Kauf und Abo-Prüfung laufen über Google Play bzw. den App Store.</span></li>
+  <li><strong>Kostenlos testen</strong><span>Android: die ersten 14 Tage ohne Abo. iPhone: 2 Wochen gratis beim ersten Abschluss des Abos im App Store; danach wird es automatisch kostenpflichtig, wenn du nicht spätestens 24 Stunden vor Ende der Gratiszeit kündigst. Für neue Einträge brauchst du danach ein Abo – monatlich oder, in ausgewählten Ländern, jährlich. Deine bestehenden Einträge bleiben immer les- und exportierbar.</span></li>
   <li><strong>Kein Medizinprodukt</strong><span>PocketSana hilft beim Festhalten deiner Daten und ersetzt keine ärztliche Beratung, Diagnose oder Behandlung.</span></li>
 </ul>
 

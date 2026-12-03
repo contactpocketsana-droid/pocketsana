@@ -36,8 +36,8 @@ E-Mail: [info@prodacts.at](mailto:info@prodacts.at)
 
 PocketSana – Meine Gesundheitsdaten<br>
 Paketname (Android) bzw. Bundle-ID (iPhone): ch.meineakte<br>
-Entwickler bei Google Play: PocketSana Felbar (Inhaber Daniel Felbar)<br>
-Anbieter im App Store: Daniel Felbar (Inhaber von PocketSana Felbar)
+Entwicklername bei Google Play: PocketSana (Anbieter: PocketSana Felbar, Inhaber Daniel Felbar)<br>
+Name im App Store: Daniel Felbar (Inhaber von PocketSana Felbar)
 
 ## Verbraucherschlichtung
 
